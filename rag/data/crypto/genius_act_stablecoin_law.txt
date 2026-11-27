@@ -1,0 +1,5 @@
+Title: GENIUS Act Becomes Law
+Source: news
+Date: 2025-07-18
+
+On July 18, 2025 the GENIUS Act was signed into law, creating the first federal rules in the United States for payment stablecoins. Issuers must back their tokens one-to-one with safe, liquid assets such as US dollars and short-term Treasury bills, and must publish what their reserves are made of every month. Only approved issuers, such as subsidiaries of banks or licensed non-bank companies, are allowed to issue payment stablecoins to people in the US. If an issuer goes bankrupt, stablecoin holders are paid before its other creditors.

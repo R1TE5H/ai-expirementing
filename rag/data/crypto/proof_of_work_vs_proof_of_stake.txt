@@ -1,0 +1,5 @@
+Title: Proof of Work vs Proof of Stake
+Source: guide
+Date: 2026-11-27
+
+A blockchain needs a way for thousands of strangers to agree on which transactions happened. This is called a consensus mechanism. In proof of work, used by Bitcoin, miners compete to solve a hard puzzle by guessing numbers with specialised hardware. The winner adds the next block and earns the reward. Attacking the network would take more computing power than everyone else combined, but the process uses a lot of electricity. In proof of stake, validators lock up (stake) their own coins instead of spending energy. Validators are chosen to propose and confirm blocks, and if they cheat, part of their stake is destroyed, which is called slashing. Ethereum switched from proof of work to proof of stake in an upgrade called the Merge on September 15, 2022, which cut its energy use by about 99.95 percent.

@@ -1,0 +1,5 @@
+Title: Stablecoins
+Source: guide
+Date: 2026-11-27
+
+A stablecoin is a cryptocurrency designed to keep a steady price, usually one US dollar. The most common kind is backed by reserves: the issuer holds cash and short-term government bonds and promises to swap each token for one dollar. Tether (USDT) and USD Coin (USDC) are the largest examples. Traders use stablecoins to move money between exchanges quickly and to hold value without leaving crypto. The main risk is whether the reserves are really there and can be paid out during a rush of withdrawals. Algorithmic stablecoins try to hold their price with code and a second token instead of reserves. The best known one, TerraUSD (UST), lost its peg in May 2022 and collapsed together with its sister token LUNA, wiping out tens of billions of dollars.

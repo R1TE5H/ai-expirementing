@@ -1,0 +1,5 @@
+Title: Ethereum Dencun Upgrade
+Source: news
+Date: 2024-03-13
+
+Ethereum activated the Dencun upgrade on March 13, 2024. Its main change, EIP-4844, also called proto-danksharding, added a new kind of data called blobs that layer 2 rollups use to post their transaction data to Ethereum. Blobs are cheaper than normal transaction data because they are only kept for about 18 days instead of forever. As a result, transaction fees on rollups such as Arbitrum, Optimism and Base dropped sharply right after the upgrade. Dencun was the first step toward full danksharding, the longer-term plan to scale Ethereum mainly through layer 2 networks.

@@ -1,0 +1,5 @@
+Title: Ethereum Pectra Upgrade
+Source: news
+Date: 2025-05-07
+
+Ethereum's Pectra upgrade went live on May 7, 2025. One of its main changes, EIP-7702, lets a normal wallet temporarily act like a smart contract wallet, so users can batch several actions into one transaction or let another account pay their gas fees. Another change, EIP-7251, raised the maximum effective balance of a single validator from 32 ETH to 2,048 ETH, so large staking operators can run far fewer validators. Pectra also doubled the target number of blobs per block, adding more cheap data space for layer 2 rollups.

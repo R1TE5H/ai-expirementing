@@ -1,0 +1,5 @@
+Title: Spot Ether ETFs Start Trading
+Source: news
+Date: 2024-07-23
+
+Exchange-traded funds holding ether started trading in the United States on July 23, 2024, about six months after the spot bitcoin ETFs. The SEC had approved the exchanges' rule changes in May 2024 and cleared the final fund documents the day before launch. Issuers included BlackRock, Fidelity and Grayscale. The funds hold ether directly but, at launch, were not allowed to stake it, so investors did not receive the staking rewards they could earn by holding ETH themselves. In their first months the ether ETFs attracted much less new money than the bitcoin ETFs had.

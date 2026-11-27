@@ -1,0 +1,5 @@
+Title: Crypto Wallets and Private Keys
+Source: guide
+Date: 2026-11-27
+
+A crypto wallet does not actually store coins. The coins live on the blockchain, and the wallet stores the private key that proves you own them. The matching public address is what you share to receive funds. Most wallets create a seed phrase of 12 or 24 words that can rebuild every key in the wallet, so anyone who sees the seed phrase can take the funds, and losing it with no backup means losing access forever. A custodial wallet, like an account on an exchange, keeps the keys for you, which is convenient but means trusting that company. A non-custodial wallet leaves the keys with you. Hot wallets are connected to the internet and easy to use, while cold wallets, such as hardware devices, keep the keys offline and are safer for long-term savings.

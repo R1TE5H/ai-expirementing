@@ -1,0 +1,5 @@
+Title: The 2024 Bitcoin Halving
+Source: news
+Date: 2024-04-20
+
+Bitcoin's fourth halving took place on April 20, 2024 at block 840,000. The reward miners receive for each new block fell from 6.25 bitcoin to 3.125 bitcoin, halving the rate at which new bitcoin is created. Because miners' income in bitcoin was cut in half overnight, miners with older machines or expensive electricity came under pressure, and transaction fees became a bigger part of their revenue. The earlier halvings in 2012, 2016 and 2020 were each followed by large price increases within the next year or so, although many other factors also move the price. The next halving is expected around 2028.

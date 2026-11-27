@@ -1,0 +1,5 @@
+Title: Bitcoin Basics
+Source: guide
+Date: 2026-11-27
+
+Bitcoin is a decentralized digital currency described in a 2008 white paper by the pseudonymous Satoshi Nakamoto. The network went live on January 3, 2009, when the first block, called the genesis block, was mined. No central bank or company is in charge. Instead, thousands of computers (nodes) each keep a copy of a shared ledger called the blockchain. Transactions are grouped into blocks roughly every 10 minutes, and each block links to the one before it, so changing an old transaction would mean redoing every block after it. The total supply is capped at 21 million bitcoin. New coins are created as a reward for the miners who add blocks, and that reward is cut in half every 210,000 blocks, about every four years, in an event called the halving.

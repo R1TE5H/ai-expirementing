@@ -1,0 +1,5 @@
+Title: Ethereum and Smart Contracts
+Source: guide
+Date: 2026-11-27
+
+Ethereum launched on July 30, 2015. Like Bitcoin it is a public blockchain, but it was designed to run programs as well as record payments. These programs, called smart contracts, are code stored on the blockchain that runs exactly as written whenever someone sends it a transaction. Smart contracts are the building blocks for decentralized exchanges, lending apps, NFTs and stablecoins. Every operation costs a fee called gas, paid in ether (ETH), the network's own currency. Gas prices rise when the network is busy, which is why simple actions can become expensive at peak times. Contracts run on the Ethereum Virtual Machine (EVM), and many other blockchains copy the EVM so the same contracts and tools work on them too.

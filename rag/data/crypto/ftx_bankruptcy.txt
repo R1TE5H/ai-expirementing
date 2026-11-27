@@ -1,0 +1,5 @@
+Title: FTX Files for Bankruptcy
+Source: news
+Date: 2022-11-11
+
+FTX, one of the largest crypto exchanges in the world, filed for Chapter 11 bankruptcy in the United States on November 11, 2022, and its founder Sam Bankman-Fried resigned as CEO. The collapse started earlier that month when reports raised questions about the balance sheet of Alameda Research, a trading firm also owned by Bankman-Fried, and customers rushed to withdraw their money. It later came out that customer deposits had been used by Alameda, leaving a gap of billions of dollars. Bankman-Fried was found guilty of fraud and conspiracy in November 2023 and sentenced to 25 years in prison in March 2024. The case led to wider calls for exchanges to prove they actually hold their customers' assets.

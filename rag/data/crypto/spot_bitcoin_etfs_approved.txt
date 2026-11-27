@@ -1,0 +1,5 @@
+Title: SEC Approves Spot Bitcoin ETFs
+Source: news
+Date: 2024-01-10
+
+On January 10, 2024 the US Securities and Exchange Commission approved the first exchange-traded funds that hold bitcoin directly, known as spot bitcoin ETFs. Eleven funds were approved at once, including ones from BlackRock and Fidelity, and Grayscale converted its existing bitcoin trust into an ETF. Trading started the next day. Before this, US investors could only buy bitcoin futures ETFs or buy the coins themselves on a crypto exchange. The ETFs let people get exposure to bitcoin through a normal brokerage account, while the fund company takes care of storing the coins. The approval came after years of rejected applications and a 2023 court ruling in favour of Grayscale.

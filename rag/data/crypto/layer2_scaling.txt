@@ -1,0 +1,5 @@
+Title: Layer 2 Scaling
+Source: guide
+Date: 2026-11-27
+
+Popular blockchains can only fit a limited number of transactions in each block, which makes them slow and expensive when demand is high. Layer 2 networks handle transactions away from the main chain (layer 1) and only send summaries back to it. On Ethereum the main approach is rollups, which bundle hundreds of transactions into one. Optimistic rollups, such as Arbitrum and Optimism, assume a bundle is valid unless someone submits a fraud proof during a challenge window. Zero-knowledge rollups, such as zkSync and Starknet, attach a cryptographic proof that the bundle is valid. Bitcoin's main layer 2 is the Lightning Network, where two users open a payment channel and can send many small, almost instant payments, settling only the final balance on the Bitcoin blockchain.

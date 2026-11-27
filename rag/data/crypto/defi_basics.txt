@@ -1,0 +1,5 @@
+Title: DeFi Basics
+Source: guide
+Date: 2026-11-27
+
+Decentralized finance (DeFi) means financial services built from smart contracts instead of banks. On a decentralized exchange such as Uniswap, people trade against a liquidity pool, a pair of tokens deposited by other users, and an automated market maker formula sets the price based on how much of each token is in the pool. The users who supply the pool earn a share of the trading fees, but if prices move a lot they can end up with less value than if they had just held the tokens, which is called impermanent loss. Lending protocols such as Aave let people deposit crypto to earn interest or borrow against it, as long as they put up more collateral than they borrow. The biggest risks are bugs in the smart contracts and loans being liquidated when collateral prices fall quickly.

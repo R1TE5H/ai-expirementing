@@ -1,0 +1,5 @@
+Title: EU MiCA Rules Begin with Stablecoins
+Source: news
+Date: 2024-06-30
+
+The European Union's Markets in Crypto-Assets regulation, known as MiCA, started to apply in stages. From June 30, 2024 its rules for stablecoins came into force: issuers of tokens linked to a single currency, which MiCA calls e-money tokens, need a licence as a bank or electronic money institution and must hold reserves backing the tokens. The rest of MiCA, covering crypto exchanges and other service providers, applied from December 30, 2024. A firm licensed in one EU country can then serve customers across the whole EU. Several exchanges limited trading of stablecoins that did not meet the new rules for their European users.
